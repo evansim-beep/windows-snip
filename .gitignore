@@ -1,0 +1,9 @@
+# build output
+Snip
+Snip-v*
+*.app/
+build/
+# macOS
+.DS_Store
+# local plists (contain your username path)
+*.plist
